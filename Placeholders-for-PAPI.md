@@ -1,4 +1,4 @@
-Available placeholders:
+### Available placeholders
 - %jobs_worknow% - Player work now or not
 - %jobs_JOB_joined% - Joined or not player to target job (true/false)
 - %jobs_JOB_worknow% - Player work now at target job or not (true/false)
@@ -8,4 +8,5 @@ Available placeholders:
 - %jobs_JOB_basesalary% - Base salary for job
 - %jobs_JOB_permboost% - Boost from permissions
 
+### Notice
 Replace JOB to target job (miner, woodcutter, hunter, fisherman or farmer).
