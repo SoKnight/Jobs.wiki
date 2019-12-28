@@ -13,7 +13,7 @@ It is just another jobs plugin :D
 - [English](https://github.com/SoKnight/Jobs/blob/master/messages_en.yml) (Default)
 - [Russian](https://github.com/SoKnight/Jobs/blob/master/messages_ru.yml)
 
-You can install it by rename messages_ru.yml (for example) to messages_en.yml in plugin folder. I add multi-locales support in next updates.
+You can install it by rename _messages_ru.yml_ (for example) to _messages_en.yml_ in plugin folder. I add multi-locales support in next updates.
 
 See command and permissions [here](https://github.com/SoKnight/Jobs/wiki/Commands-and-permissions).
 
